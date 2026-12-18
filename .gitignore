@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables & secrets (CRITICAL: Never commit .env)
+.env
+.env.server
+.env.local
+.env.*.local
+!.env.example
+
+# Database files & local SQLite backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Flask instance folder & temporary files
+instance/
+.webassets-cache
+
+# Testing & code coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Editor / IDE configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+data/uploads/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
